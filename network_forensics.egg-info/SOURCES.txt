@@ -1,0 +1,12 @@
+README.md
+setup.py
+network_forensics.egg-info/PKG-INFO
+network_forensics.egg-info/SOURCES.txt
+network_forensics.egg-info/dependency_links.txt
+network_forensics.egg-info/top_level.txt
+test/test_models.py
+test/test_processor.py
+utils/__init__.py
+utils/model_trainer.py
+utils/pcap_processor.py
+utils/report_generator.py
